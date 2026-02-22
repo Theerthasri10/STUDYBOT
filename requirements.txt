@@ -3,7 +3,7 @@ langchain
 langchain_groq
 langchain_core
 langchain_community
-pymango
+pymongo
 fastapi
 uvicorn
 python-multipart
